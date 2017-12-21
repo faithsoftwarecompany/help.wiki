@@ -7,17 +7,13 @@ or other details to help you with your experience.
 
 When do we collect information?
 
-We collect information from you when you or enter information on our site.
+We collect information from you when you or enter information on our app.
 
 
 How do we use your information?
 
 We may use the information we collect from you when you register, make a purchase, sign up for our newsletter, respond to a survey or marketing communication, surf the website, or use certain other site features in the following ways:
 
-
-How do we protect your information?
-
-Our website is scanned on a regular basis for security holes and known vulnerabilities in order to make your visit to our site as safe as possible.
 
 We do not use Malware Scanning.
 
