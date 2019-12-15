@@ -10,7 +10,7 @@ We collect information from you when you or enter information on our app.
 
 How do we use your information?
 
-We may use the information we collect from you when you register, make a purchase, sign up for our newsletter, respond to a survey or marketing communication, surf the website, or use certain other site features in the following ways:
+We dont use any your information.
 
 Why we need permissions for the app?
 As this application is related with phone and internet speed. It requires some permissons.
